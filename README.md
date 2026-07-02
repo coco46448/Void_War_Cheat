@@ -1,6 +1,7 @@
 Savefile Editor for Void War
 
  Installation Guide: Download [Python]([url](https://apps.microsoft.com/detail/9pnrbtzxmb4z?hl=en-US&gl=US)) and open Void_War_SE.py 
+ Python: https://apps.microsoft.com/detail/9pnrbtzxmb4z?hl=en-US&gl=US
 
 Functionalities:
 Edit scrap and missile count, cargo and equipment inventory, ship modules.
