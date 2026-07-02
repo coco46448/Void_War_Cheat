@@ -7,8 +7,8 @@ Credit to Steam user \[TRP]narutodeweese and his guide at: https://steamcommunit
 
 Credit to Steam user The Mogician for the original save editor at: https://steamcommunity.com/sharedfiles/filedetails/?id=3496880776
 
-The dictionaries aren't complete, feel free to dm me (send my your save files!) by discussions to share the missing IDs.
-
+The dictionaries aren't complete, feel free to dm me (send my your save files!) on Reddit to share the missing IDs.
+https://www.reddit.com/user/Coco46448/
 
 
 Save files located in:
